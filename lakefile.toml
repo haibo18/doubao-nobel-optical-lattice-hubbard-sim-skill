@@ -1,0 +1,5 @@
+name = "doubao-nobel-optical-lattice-hubbard-sim-skill"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
